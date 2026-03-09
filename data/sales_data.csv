@@ -1,0 +1,13 @@
+Month,Region,Category,Product,Revenue
+Jan,North,Electronics,Laptop,12000
+Jan,South,Furniture,Desk,5000
+Feb,North,Electronics,Monitor,7000
+Feb,West,Electronics,Keyboard,3000
+Mar,South,Furniture,Chair,4000
+Mar,East,Electronics,Tablet,6500
+Apr,North,Furniture,Desk,4500
+Apr,West,Electronics,Mouse,2000
+May,East,Electronics,Laptop,10000
+May,South,Furniture,Chair,4200
+Jun,North,Electronics,Monitor,7500
+Jun,West,Furniture,Desk,3800
