@@ -105,7 +105,7 @@ with col2:
     fig4 = px.bar(product_chart, x="Product", y="Revenue",
                   title="Top Products by Revenue",
                   color="Product",
-                  color_discrete_sequence=px.colors.qualitative.Viridis)
+                  color_discrete_sequence=px.colors.sequential.Viridis)
     fig4.update_layout(xaxis_title="Product", yaxis_title="Revenue ($)", showlegend=False)
     st.plotly_chart(fig4, use_container_width=True)
 
